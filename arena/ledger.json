@@ -561,6 +561,56 @@
      "reason": "感恩節美股休市，週五僅半日市；NVDA收149.30美元仍遠高於115止蝕，AMZN、MSFT跌幅收窄；現金僅10.44美元無法加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
     }
+   ],
+   "2026-11-30": [
+    {
+     "ai": "Claude",
+     "date": "2026-11-27",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "WMT",
+     "shares": null,
+     "stop": 124.0,
+     "price_seen": "133.13",
+     "reason": "WMT收133.13貼近52週高135.16，已獲利5.1%；止蝕由121上移至124（約-6.9%）鎖定利潤。其餘倉位不變，現金僅97美元無法加倉",
+     "sources": "GOOGLEFINANCE NASDAQ:WMT（Research分頁，2026-11-27收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-11-27",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "JNJ",
+     "shares": null,
+     "stop": 255.0,
+     "price_seen": "275.51",
+     "reason": "JNJ收275.51，原止蝕248距現價約-10%過寬；上移至255（約-7.4%），與其他持倉風險一致。AAPL 328、KO 89、XOM 147止蝕不變",
+     "sources": "GOOGLEFINANCE NYSE:JNJ（Research分頁，2026-11-27收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-11-27",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "AAPL",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "358.54",
+     "reason": "科技反彈，增加大型科技股曝險，保留現金應對波動。",
+     "sources": "https://de.finance.yahoo.com/quote/AAPL/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-11-27",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週五半日市反彈，S&P升1.6%、納指升2.31%，全週最佳；AMZN升4%受惠黑五網購，NVDA僅升0.8%落後晶片反彈但仍高於115止蝕三成；現金僅10.44美元無法加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://firstfeednews.com/2026/11/27/day-ahead-market-preview-nov-30-2026/"
+    }
    ]
   },
   "CA": {
@@ -1112,6 +1162,44 @@
      "price_seen": "",
      "reason": "TSX週四靠穩，組合單日升0.64%排第三；五隻持倉全數高於止蝕，現金僅102.79加元只夠買一股CNQ，加倉意義不大；假期後再部署，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    }
+   ],
+   "2026-11-30": [
+    {
+     "ai": "Claude",
+     "date": "2026-11-27",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "CP.TO",
+     "shares": 3.0,
+     "stop": null,
+     "price_seen": "133.89",
+     "reason": "閒置現金486加元約佔9.5%；CP週五升0.64%收133.89，月內由128升至近52週高136.04，趨勢最穩，加3股至10股。原有123止蝕適用全部持倉",
+     "sources": "GOOGLEFINANCE TSE:CP（Research分頁，2026-11-27收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-11-27",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "TRI.TO",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "158.76",
+     "reason": "資訊服務股反彈，分散銀行與能源集中風險，控制新倉規模。",
+     "sources": "https://finance.yahoo.com/quote/TRI.TO/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-11-27",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX週五升1.2%收34,839點，全週升4.97%；SHOP升4.9%至202.90加元，CNQ靠穩；五隻全數高於止蝕，現金僅102.79加元只夠買一股，週一加拿大第三季GDP及銀行業績週前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; http://www.baystreet.ca/marketupdates/15574/tsx-leaps-to-end-week"
     }
    ]
   }
