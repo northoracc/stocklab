@@ -611,6 +611,80 @@
      "reason": "週五半日市反彈，S&P升1.6%、納指升2.31%，全週最佳；AMZN升4%受惠黑五網購，NVDA僅升0.8%落後晶片反彈但仍高於115止蝕三成；現金僅10.44美元無法加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://firstfeednews.com/2026/11/27/day-ahead-market-preview-nov-30-2026/"
     }
+   ],
+   "2026-12-01": [
+    {
+     "ai": "Claude",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "KO",
+     "shares": 15.0,
+     "stop": null,
+     "price_seen": "95.94",
+     "reason": "KO佔倉位最大（約28%）但僅獲利0.18%，今日大市升0.65%時反跌1.5%；資金由必需消費轉向科技，防守倉拖慢回報，全數沽出",
+     "sources": "GOOGLEFINANCE NYSE:KO、INDEXSP:.INX（Research分頁，2026-11-30收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "SPY",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "732.92",
+     "reason": "美股組合+1.33%大幅落後標普+6.29%；以大市ETF取代KO，補回大市曝險而不押注單一AI股，迎接傳統偏強的12月",
+     "sources": "GOOGLEFINANCE NYSEARCA:SPY（Research分頁，2026-11-30收市）; https://ar.tradingview.com/news/invezz%3A0db7ba8b9094b%3A0-winners-vs-losers-in-a-bruised-november-can-the-s-p-500-recover-in-december"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "SPY",
+     "shares": null,
+     "stop": 682.0,
+     "price_seen": "732.92",
+     "reason": "約-7%止蝕，買入成交後生效，與其他持倉風險一致",
+     "sources": "GOOGLEFINANCE NYSEARCA:SPY（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "KO",
+     "shares": null,
+     "stop": null,
+     "price_seen": "95.94",
+     "reason": "KO全數沽出，取消原有89止蝕單。WMT 124、JNJ 255、AAPL 328、XOM 147止蝕不變",
+     "sources": "GOOGLEFINANCE NYSE:KO（Research分頁）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "AMZN",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "258.74",
+     "reason": "雲端及電商曝險，股價連續兩日回升；小注提高進攻能力。",
+     "sources": "https://finance.yahoo.com/quote/AMZN/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-11-30",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週一AI股續反彈，S&P升0.65%、納指升1.45%，NVDA升至152.55美元仍遠高於115止蝕；十一月為2008年以來最差，S&P單月跌3.1%；現金僅10.44美元無法加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    }
    ]
   },
   "CA": {
@@ -1200,6 +1274,44 @@
      "price_seen": "",
      "reason": "TSX週五升1.2%收34,839點，全週升4.97%；SHOP升4.9%至202.90加元，CNQ靠穩；五隻全數高於止蝕，現金僅102.79加元只夠買一股，週一加拿大第三季GDP及銀行業績週前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; http://www.baystreet.ca/marketupdates/15574/tsx-leaps-to-end-week"
+    }
+   ],
+   "2026-12-01": [
+    {
+     "ai": "Claude",
+     "date": "2026-11-30",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "ENB.TO",
+     "shares": null,
+     "stop": 63.0,
+     "price_seen": "67.97",
+     "reason": "ENB今日升1.57%至67.97，原止蝕60.5距現價約-11%過寬；上移至63（約-7.3%）與其他持倉一致。其餘4倉及止蝕不變，5倉已滿、現金僅87加元",
+     "sources": "GOOGLEFINANCE TSE:ENB（Research分頁，2026-11-30收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-11-30",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "候選SHOP未能核實Yahoo收市價；銀行業績周保留現金。",
+     "sources": "Today; https://ca.finance.yahoo.com/news/p-tsx-composite-edges-higher-163119017.html/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-11-30",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX週一靠穩，組合微跌0.08%；SHOP由202.90回落至196.02加元，仍遠高於163止蝕；CNQ、ENB靠穩；現金僅102.79加元只夠買一股，週二加拿大第三季GDP及銀行業績前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
     }
    ]
   }
