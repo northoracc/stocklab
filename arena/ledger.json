@@ -759,6 +759,44 @@
      "reason": "十二月開局強勁，S&P升0.81%、納指升1.31%，AI晶片反彈；NVDA收156.67美元仍遠高於115止蝕，MSFT、AMZN靠穩；現金僅10.44美元無法加倉，週五就業報告前不追高，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.tipranks.com/news/markets-gets-off-to-strong-start-in-december-as-tech-stocks-rebound"
     }
+   ],
+   "2026-12-03": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-02",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "XOM",
+     "shares": null,
+     "stop": 151.0,
+     "price_seen": "163.06",
+     "reason": "XOM升0.54%收163.06，已獲利約3%；原止蝕147距現價約-10%過寬，上移至151（約-7.4%）。5倉已滿（AAPL、SPY、WMT、XOM、QQQ），現金約180美元不加倉，WMT 124、AAPL 328、SPY 682、QQQ 622止蝕不變",
+     "sources": "GOOGLEFINANCE NYSE:XOM（Research分頁，2026-12-02收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-02",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "擬減持KO及增持QQQ；Research已取得收市參考價，但Yahoo當日最終價未核實，依規則暫停調倉。",
+     "sources": "Today; Research!A2:C3; https://finance.yahoo.com/quote/KO/history/; https://finance.yahoo.com/quote/QQQ/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-02",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週三美股分化，道指升0.63%七連升、納指跌0.45%，資金由AI輪動至防守股；NVDA跌3.16%至151.72美元仍遠高於115止蝕；MSFT、AMZN靠穩，JNJ、JPM受惠輪動；現金僅10.44美元無法加倉，週五就業報告前不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
+    }
    ]
   },
   "CA": {
@@ -1424,6 +1462,44 @@
      "price_seen": "",
      "reason": "TSX升0.12%至34,991點五連升，油價升4.7%利好CNQ、ENB；五隻持倉全數高於止蝕，SHOP收201.29加元仍遠高於163止蝕；現金僅102.79加元，銀行業績週前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://thelibraryestate.com/markets/canada/"
+    }
+   ],
+   "2026-12-03": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-02",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "ENB.TO",
+     "shares": null,
+     "stop": 64.5,
+     "price_seen": "69.36",
+     "reason": "ENB升1.08%收69.36，累升約6%；止蝕由63上移至64.5（約-7%）鎖定利潤。銀行業績週個股事件風險高，不換倉；其餘4倉及止蝕（CP 126、L 66、DOL 206、ATD 79）不變，5倉已滿",
+     "sources": "GOOGLEFINANCE TSE:ENB、TSE:XIC（Research分頁，2026-12-02收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-02",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "SHOP參考價已取得，但Yahoo當日最終價未核實；不估價落單。",
+     "sources": "Today; Research!A4:C4; https://finance.yahoo.com/quote/SHOP.TO/; https://www.reuters.com/markets/europe/tsx-futures-rise-bank-earnings-lift-sentiment-2026-12-02/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-02",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX升1.19%至35,408點六連升，銀行業績理想、油價升至87.48美元利好CNQ、ENB；五隻持倉全數高於止蝕，SHOP收202.99加元仍遠高於163止蝕；現金僅102.79加元，銀行業績週前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612028506/sptsx-composite-index-ends-119-higher-at-3540814-data-talk"
     }
    ]
   }
