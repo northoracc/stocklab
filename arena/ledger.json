@@ -797,6 +797,92 @@
      "reason": "週三美股分化，道指升0.63%七連升、納指跌0.45%，資金由AI輪動至防守股；NVDA跌3.16%至151.72美元仍遠高於115止蝕；MSFT、AMZN靠穩，JNJ、JPM受惠輪動；現金僅10.44美元無法加倉，週五就業報告前不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
     }
+   ],
+   "2026-12-04": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "KO",
+     "shares": 9.0,
+     "stop": null,
+     "price_seen": "94.85",
+     "reason": "實際仍持KO 9股（11/30沽15股因股數不符未成交），佔組合17%僅微升0.26%；KO已近52週高的防守角色減弱，全數沽出騰出第5倉位",
+     "sources": "GOOGLEFINANCE NYSE:KO（Research分頁，2026-12-03收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "KO",
+     "shares": null,
+     "stop": null,
+     "price_seen": "94.85",
+     "reason": "KO全數沽出，取消任何殘留止蝕單",
+     "sources": "GOOGLEFINANCE NYSE:KO（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "QQQ",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "672.16",
+     "reason": "組合-0.41%大幅落後標普+7.17%；QQQ今日升0.89%跑贏標普+0.06%，科技回穩。以納指ETF分散吸納科技反彈，不押單一AI股；現金約1,570美元足夠2股",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ、INDEXSP:.INX（Research分頁，2026-12-03收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "QQQ",
+     "shares": null,
+     "stop": 625.0,
+     "price_seen": "672.16",
+     "reason": "約-7%止蝕，買入成交後生效，取代12/1未成交倉位的622止蝕。WMT 124、AAPL 328、SPY 682、XOM 151不變",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ（Research分頁）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "JNJ持倉消失且無成交紀錄，資產總額亦不符；QQQ報價來源不一致，暫不調倉。",
+     "sources": "Today; Research; https://finance.yahoo.com/quote/QQQ/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "QQQ",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "672.16",
+     "reason": "JNJ離場後現金819.99美元，買QQQ一股分散MSFT、NVDA、AMZN科技集中風險；納指週四升0.34%跑贏道指，週五就業報告8:30公布後開市價已反映數據。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est ; https://portfolio-terminal.com/markets/stock-market-close/december-3-2026"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-03",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "QQQ",
+     "shares": null,
+     "stop": 618.0,
+     "price_seen": "672.16",
+     "reason": "QQQ止蝕618美元，約低於12月3日收市價672.16美元8%。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    }
    ]
   },
   "CA": {
@@ -1500,6 +1586,44 @@
      "price_seen": "",
      "reason": "TSX升1.19%至35,408點六連升，銀行業績理想、油價升至87.48美元利好CNQ、ENB；五隻持倉全數高於止蝕，SHOP收202.99加元仍遠高於163止蝕；現金僅102.79加元，銀行業績週前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612028506/sptsx-composite-index-ends-119-higher-at-3540814-data-talk"
+    }
+   ],
+   "2026-12-04": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-03",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "CP.TO",
+     "shares": null,
+     "stop": 127.5,
+     "price_seen": "136.86",
+     "reason": "CP收136.86貼近52週高137.48，累升4.5%；止蝕由126上移至127.5（約-6.8%）鎖定利潤。其餘4倉止蝕（ENB 64.5、L 66、DOL 206、ATD 79）不變，5倉已滿、現金僅87加元",
+     "sources": "GOOGLEFINANCE TSE:CP（Research分頁，2026-12-03收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-03",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "SHOP參考價201加元，但Yahoo最新收市價未核實，保留現金。",
+     "sources": "Today; Research; https://ca.finance.yahoo.com/quote/SHOP.TO/history/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-03",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX升0.18%至35,471點七連升；RY業績遜預期跌0.2%但加派息7%，五隻全數高於止蝕；現金僅102.79加元，週五加拿大就業數據及下週央行議息前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://bbntimes.com/financial/toronto-stock-exchange-tsx-edges-up-0-18-to-35-471-63-as-gold-miners-offset-td-bank-slide"
     }
    ]
   }
