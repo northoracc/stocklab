@@ -883,6 +883,140 @@
      "reason": "QQQ止蝕618美元，約低於12月3日收市價672.16美元8%。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
     }
+   ],
+   "2026-12-07": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "QQQ",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "654.41",
+     "reason": "週五AI晶片股急跌（NVDA、AVGO各-7.8%），QQQ跌2.64%至654.41，持倉虧1.7%；12月8–9日議息前納指波動最大，沽出唯一一股QQQ降低AI集中風險",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ（Research分頁，2026-12-04收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "QQQ",
+     "shares": null,
+     "stop": null,
+     "price_seen": "654.41",
+     "reason": "QQQ全數沽出，取消622／625止蝕單",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "BRK-B",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "581.95",
+     "reason": "週五大市跌1.47%而BRK.B逆市升1.3%，貼近52週高596.92；保險及現金充裕，加息環境下較抗跌，取代QQQ作第5倉；沽QQQ後現金約844美元足夠",
+     "sources": "GOOGLEFINANCE NYSE:BRK.B、INDEXSP:.INX（Research分頁，2026-12-04收市）; https://finimize.com/content/ai-stocks-brace-for-jobs-data-and-a-fed-tone-check"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "BRK-B",
+     "shares": null,
+     "stop": 541.0,
+     "price_seen": "581.95",
+     "reason": "約-7%止蝕，買入成交後生效，與其他持倉風險一致。WMT 124、AAPL 328、SPY 682、XOM 151止蝕不變",
+     "sources": "GOOGLEFINANCE NYSE:BRK.B（Research分頁）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "JNJ持倉恢復；AI股急跌，KO及QQQ的Yahoo收市價未核實，維持配置。",
+     "sources": "Today; Research; https://finance.yahoo.com/quote/QQQ/history/; https://finance.yahoo.com/quote/KO/history/"
+    },
+    {
+     "ai": "Gemini",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "MSFT",
+     "shares": 3.0,
+     "stop": null,
+     "price_seen": "450",
+     "reason": "MSFT跌至450美元累虧11.08%嚴重拖累組合，趁下週聯儲議息前果斷止蝕清倉並釋放資金轉入大盤ETF",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Gemini",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "MSFT",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "隨賣出全部MSFT持倉，同步取消原有445美元止蝕單",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Gemini",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "SPY",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "728.08",
+     "reason": "標普500累升5.60%趨勢穩健，運用賣出MSFT資金及現金買入2股SPY以分散單一科技股風險",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Gemini",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "SPY",
+     "shares": 2.0,
+     "stop": 677.0,
+     "price_seen": "728.08",
+     "reason": "設定約7%止蝕保護，控制大盤ETF在聯儲議息週的短期回調風險",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "QQQ",
+     "shares": null,
+     "stop": 618.0,
+     "price_seen": "654.41",
+     "reason": "12月3日買QQQ一股被拒（已持五隻，JNJ其實仍在持倉），止蝕618無持倉可依，取消以免殘留。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-04",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週五就業報告遜預期，S&P跌1.47%、納指跌2.37%；NVDA跌7.81%至138.81美元仍高於115止蝕，MSFT收450美元僅高於445止蝕5美元；現金僅10.44美元無法加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://worldmoneyroadmap.com/en/reports/2026-12-04-evening/ ; https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/"
+    }
    ]
   },
   "CA": {
@@ -1624,6 +1758,56 @@
      "price_seen": "",
      "reason": "TSX升0.18%至35,471點七連升；RY業績遜預期跌0.2%但加派息7%，五隻全數高於止蝕；現金僅102.79加元，週五加拿大就業數據及下週央行議息前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://bbntimes.com/financial/toronto-stock-exchange-tsx-edges-up-0-18-to-35-471-63-as-gold-miners-offset-td-bank-slide"
+    }
+   ],
+   "2026-12-07": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-04",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "DOL.TO",
+     "shares": null,
+     "stop": 209.0,
+     "price_seen": "224.24",
+     "reason": "DOL收224.24貼近52週高226.9，累升2.6%；原止蝕206距現價約-8.1%，上移至209（約-6.8%）。其餘4倉止蝕（CP 127.5、ENB 64.5、L 66、ATD 79）不變，5倉已滿、現金僅87加元",
+     "sources": "GOOGLEFINANCE TSE:DOL（Research分頁，2026-12-04收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-04",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "科技及能源受壓，SHOP的Yahoo收市價未核實，保留現金。",
+     "sources": "Today; Research; https://ca.finance.yahoo.com/news/p-tsx-composite-edges-higher-163413177.html"
+    },
+    {
+     "ai": "Gemini",
+     "date": "2026-12-04",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "加股單日再升0.68%總回報達3.36%穩居第二，四隻藍籌持倉均安全高於止蝕線，下週央行議息前維持現狀",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-04",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX週五微跌0.04%至35,458點，全週升1.78%；加拿大新增24,000職位，失業率降至6.4%；五隻全數高於止蝕，現金僅102.79加元，央行議息前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612047877/sptsx-composite-index-ends-the-week-178-higher-at-3545883-data-talk"
     }
    ]
   }
