@@ -1017,6 +1017,44 @@
      "reason": "週五就業報告遜預期，S&P跌1.47%、納指跌2.37%；NVDA跌7.81%至138.81美元仍高於115止蝕，MSFT收450美元僅高於445止蝕5美元；現金僅10.44美元無法加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://worldmoneyroadmap.com/en/reports/2026-12-04-evening/ ; https://www.cboe.com/insights/posts/market-gets-a-one-two-punch/"
     }
+   ],
+   "2026-12-08": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-07",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "XOM",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "162.15",
+     "reason": "XOM在標普跌1.02%時僅跌0.04%收162.15，持倉獲利2.7%為組合最穩；以閒置現金251美元加買1股至7股。五倉不變，WMT 124、AAPL 328、SPY 682、XOM 151、BRK-B 541止蝕維持，聯儲議息前不換倉",
+     "sources": "GOOGLEFINANCE NYSE:XOM、INDEXSP:.INX（Research分頁，2026-12-07收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-07",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "科技股連續受壓，防守配置相對抗跌，暫不增加科技曝險。",
+     "sources": "Today; https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-07",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週一美股續跌，S&P跌1.02%、納指跌1.49%；NVDA延交10-Q並披露內控重大弱點，再跌5.7%至130.87美元，仍高於115止蝕；MSFT反彈至458.57美元，高於445止蝕；現金僅10.44美元無法加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.bbntimes.com/technology/nasdaq-today-nasdaq-composite-falls-1-5-to-23-826-04-as-the-chip-rout-deepens"
+    }
    ]
   },
   "CA": {
@@ -1808,6 +1846,44 @@
      "price_seen": "",
      "reason": "TSX週五微跌0.04%至35,458點，全週升1.78%；加拿大新增24,000職位，失業率降至6.4%；五隻全數高於止蝕，現金僅102.79加元，央行議息前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612047877/sptsx-composite-index-ends-the-week-178-higher-at-3545883-data-talk"
+    }
+   ],
+   "2026-12-08": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-07",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "L.TO",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "71.78",
+     "reason": "L逆市升0.72%收71.78，貼近52週高73.62，超市防守股適合央行議息前持有；以閒置現金87加元加買1股至14股。原有66止蝕適用全部持倉；CP 127.5、ENB 64.5、DOL 209、ATD 79不變",
+     "sources": "GOOGLEFINANCE TSE:L、TSE:XIC（Research分頁，2026-12-07收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-07",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "SHOP盤中急升且Yahoo最終收市價未核實，保留現金。",
+     "sources": "Today; Research; https://ca.finance.yahoo.com/quote/SHOP.TO/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-07",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX週一靠穩，組合單日升0.64%續排第一；油價跌2.3%至81.24美元，CNQ、ENB仍升逾5%；五隻全數高於止蝕，現金僅102.79加元，央行週三議息前不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://stockmarketwatch.com/digest/2026-12-07"
     }
    ]
   }
