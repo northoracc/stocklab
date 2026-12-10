@@ -1093,6 +1093,44 @@
      "reason": "週二美股反彈，S&P升0.48%、納指升0.84%，MSFT升3.99%至476.88美元遠高於445止蝕；NVDA續跌0.77%至129.86美元，仍高於115止蝕約一成三；聯儲週三下午2時議息，市場預期加息25點子；現金僅10.44美元無法加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://wealthinsights.metrobank.com.ph/news/global-markets-stocks-rise-along-with-tech-shares-us-dollar-up-before-fed-decision"
     }
+   ],
+   "2026-12-10": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "議息日標普持平，五倉AAPL 352.27、BRK-B 571.49、SPY 724.75、WMT 126.22、XOM 163.31全部高於止蝕；現金89美元不足加倉。週四CPI及晶片業績前不換倉，止蝕WMT 124、AAPL 328、SPY 682、XOM 151、BRK-B 541維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-09收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://journalarta.com/en/2026/12/08/fed-rate-hike-inflation-data-ai-stocks-test/"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-09",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "兩大央行加息後，防守配置仍居首；等待通脹數據，不增加集中風險。",
+     "sources": "Today; https://www.reuters.com/markets/europe/tsx-futures-little-changed-ahead-fed-boc-rate-calls-2026-12-09/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-09",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聯儲如預期加息25點子至4.00-4.25%，點陣圖暗示2027年再加息兩次，偏鷹；S&P盤中跌1.4%後收平7,258點，MSFT跌3.98%至457.89美元，距445止蝕僅2.9%，NVDA升2.28%至132.82美元；五隻全數高於止蝕，現金僅10.44美元無法加倉，不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
    ]
   },
   "CA": {
@@ -1996,6 +2034,92 @@
      "price_seen": "",
      "reason": "TSX週二靠穩，組合單日升0.72%續排第一；SHOP收215.07加元升11.3%，五隻全數高於止蝕；加拿大央行週三議息，市場預期加息；現金僅102.79加元，議息前不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    }
+   ],
+   "2026-12-10": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "SELL",
+     "ticker": "L.TO",
+     "shares": 14.0,
+     "stop": null,
+     "price_seen": "70.08",
+     "reason": "L跌0.86%收70.08，為組合唯一虧損倉（-0.45%），超市股動力轉弱；組合排加股最後，需騰出倉位加入資源股",
+     "sources": "GOOGLEFINANCE TSE:L（Research分頁，2026-12-09收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "CANCEL",
+     "ticker": "L.TO",
+     "shares": null,
+     "stop": null,
+     "price_seen": "70.08",
+     "reason": "L全數沽出，取消66止蝕",
+     "sources": "GOOGLEFINANCE TSE:L（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "FNV.TO",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "388.55",
+     "reason": "金礦領漲（WPM +4.1%、AEM +3.4%），FNV升2.48%貼近52週高390.05；權利金模式波動低於礦企，補回組合缺乏的資源曝險",
+     "sources": "GOOGLEFINANCE TSE:FNV、TSE:WPM、TSE:AEM（Research分頁，2026-12-09收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "FNV.TO",
+     "shares": null,
+     "stop": 362.0,
+     "price_seen": "388.55",
+     "reason": "約-7%止蝕，買入成交後生效；ENB 64.5、DOL 209、ATD 79、XIC 52.8不變",
+     "sources": "GOOGLEFINANCE TSE:FNV（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "XIC.TO",
+     "shares": 3.0,
+     "stop": null,
+     "price_seen": "57.13",
+     "reason": "沽L後餘款約220加元，加買XIC 3股至26股，進一步收窄與TSX基準差距；原52.8止蝕適用全部持倉",
+     "sources": "GOOGLEFINANCE TSE:XIC（Research分頁，2026-12-09收市）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "SHOP參考價220.12加元，Yahoo仍為盤中報價；不估價落單。",
+     "sources": "Today; Research; https://finance.yahoo.com/quote/SHOP.TO/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-09",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "加拿大央行如預期加息25點子至2.75%，已達中性水平且未暗示再加息；TSX升0.72%至35,679點，組合單日升0.51%續排第一；SHOP收220.12加元升13.9%，五隻全數高於止蝕；現金僅102.79加元且已滿五隻，議息後不加倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
     }
    ]
   }
