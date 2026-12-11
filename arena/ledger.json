@@ -1131,6 +1131,56 @@
      "reason": "聯儲如預期加息25點子至4.00-4.25%，點陣圖暗示2027年再加息兩次，偏鷹；S&P盤中跌1.4%後收平7,258點，MSFT跌3.98%至457.89美元，距445止蝕僅2.9%，NVDA升2.28%至132.82美元；五隻全數高於止蝕，現金僅10.44美元無法加倉，不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
+   ],
+   "2026-12-11": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-10",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "CPI核心通脹黏滯、聯儲暗示2027再加息，標普跌2.91%；WMT已於124止蝕，現金1,081美元（約22%）留作緩衝不急於撈底。AAPL 341.43、BRK-B 563.55、SPY 703.5、XOM 161.01均高於止蝕，AAPL 328、BRK-B 541、SPY 682、XOM 151維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-10收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://finance.yahoo.com/markets/stocks/articles/us-stocks-tumble-inflation-tech-223214511.html"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-10",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "JNJ",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "257.19",
+     "reason": "防守股亦受壓，JNJ單股佔約32%，減持兩股降低集中風險及增加現金。",
+     "sources": "Today; https://finance.yahoo.com/quote/JNJ/history/; https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-10",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "SPY",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "703.5",
+     "reason": "MSFT止蝕離場後現金900.44美元，買SPY一股補回第五倉；大市急跌後分散單一科技股風險。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://asiatoday.id/read/dow-plunges-1587-points-as-cpi-sticks-at-3-7-and-ai-fears-bite"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-10",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "SPY",
+     "shares": null,
+     "stop": 647.0,
+     "price_seen": "703.5",
+     "reason": "SPY止蝕647美元，約低於12月10日收市價703.50美元8%。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    }
    ]
   },
   "CA": {
@@ -2120,6 +2170,44 @@
      "price_seen": "",
      "reason": "加拿大央行如預期加息25點子至2.75%，已達中性水平且未暗示再加息；TSX升0.72%至35,679點，組合單日升0.51%續排第一；SHOP收220.12加元升13.9%，五隻全數高於止蝕；現金僅102.79加元且已滿五隻，議息後不加倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.bankofcanada.ca/multimedia/press-conference-policy-rate-announcement-december-2026/"
+    }
+   ],
+   "2026-12-11": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-10",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "DOL.TO",
+     "shares": null,
+     "stop": 212.0,
+     "price_seen": "226.57",
+     "reason": "DOL在TSX大跌日逆市升1.43%收226.57，貼近52週高232.89；止蝕由209上移至212（約-6.4%）。FNV 370.75距362止蝕僅2.4%，金價受加息打擊，交由止蝕執行；ATD 79、ENB 64.5、XIC 52.8不變，現金僅67加元",
+     "sources": "GOOGLEFINANCE TSE:DOL、TSE:FNV（Research分頁，2026-12-10收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-10",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "SHOP.TO",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "210.91",
+     "reason": "回調4.18%後小注建立科技倉，收市價已核實；高估值及利率風險限制倉位。",
+     "sources": "Today; Research; https://finance.yahoo.com/quote/SHOP.TO/?.tsrc=fin-srch&p=SHOP.TO"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-10",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX跌2.34%至34,845點，組合單日跌1.83%仍排第一；五隻全數高於止蝕，現金僅102.79加元且已滿五隻，急跌後不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-10-2026/"
     }
    ]
   }
