@@ -1181,6 +1181,80 @@
      "reason": "SPY止蝕647美元，約低於12月10日收市價703.50美元8%。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
     }
+   ],
+   "2026-12-14": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "SELL",
+     "ticker": "XOM",
+     "shares": 7.0,
+     "stop": null,
+     "price_seen": "152.54",
+     "reason": "以色列換總理、眾議院表決限制伊朗戰事，Brent跌近6%至8月以來低位，XOM跌5.28%收152.54，低位152.26離151止蝕僅一步；地緣溢價退潮屬趨勢性，主動沽出避免裂口低開",
+     "sources": "GOOGLEFINANCE NYSE:XOM（Research分頁，2026-12-11收市）; https://ucapital.com/en/news/politics/oil-falls-netanyahu-exit-house-vote-iran-war-6b1be17fc884248cf7d055ac ; https://www.gurufocus.com/news/9252666/exxon-xom-stock-is-down-45-today-oil-prices-sink"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "XOM",
+     "shares": null,
+     "stop": null,
+     "price_seen": "152.54",
+     "reason": "XOM全數沽出，取消151止蝕",
+     "sources": "GOOGLEFINANCE NYSE:XOM（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "QQQ",
+     "shares": 2.0,
+     "stop": null,
+     "price_seen": "640.57",
+     "reason": "油價急跌紓緩通脹，週五科技反彈（AVGO業績後+8.7%、META+5.85%），QQQ升1.26%；以納指ETF承接科技回升，不押單一晶片股",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ、NASDAQ:AVGO、NASDAQ:META（Research分頁，2026-12-11收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "QQQ",
+     "shares": null,
+     "stop": 596.0,
+     "price_seen": "640.57",
+     "reason": "約-7%止蝕，買入成交後生效",
+     "sources": "GOOGLEFINANCE NASDAQ:QQQ（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "SPY",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "705.29",
+     "reason": "沽XOM後現金約2,150美元，加買SPY 1股至3股，收窄與標普基準差距；原682止蝕適用全部持倉。AAPL 328、BRK-B 541止蝕不變",
+     "sources": "GOOGLEFINANCE NYSEARCA:SPY（Research分頁，2026-12-11收市）"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-11",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週五美股窄幅反彈，S&P升0.28%至7,066點、納指升1.09%，AVGO業績後飆8.72%至350.80美元；五隻全數高於止蝕，JNJ收258.48美元距249止蝕最近僅3.8%緩衝，現金僅197.60美元且已滿五隻，不追高買AVGO，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    }
    ]
   },
   "CA": {
@@ -2208,6 +2282,56 @@
      "price_seen": "",
      "reason": "TSX跌2.34%至34,845點，組合單日跌1.83%仍排第一；五隻全數高於止蝕，現金僅102.79加元且已滿五隻，急跌後不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-10-2026/"
+    }
+   ],
+   "2026-12-14": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "CA",
+     "action": "CANCEL",
+     "ticker": "FNV.TO",
+     "shares": null,
+     "stop": null,
+     "price_seen": "359.99",
+     "reason": "FNV週五低見359.99觸及362止蝕，倉位已沽清；取消任何殘留止蝕單",
+     "sources": "GOOGLEFINANCE TSE:FNV（Research分頁，2026-12-11）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "RY.TO",
+     "shares": 3.0,
+     "stop": null,
+     "price_seen": "262.36",
+     "reason": "FNV止蝕後現金約790加元、空出第5倉；組合欠銀行股而RY為TSX最大權重，較52週高回落14%，油價急跌時逆市升0.37%",
+     "sources": "GOOGLEFINANCE TSE:RY、TSE:XIC（Research分頁，2026-12-11收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-11",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "RY.TO",
+     "shares": null,
+     "stop": 245.0,
+     "price_seen": "262.36",
+     "reason": "約-6.6%止蝕，買入成交後生效；ATD 79、DOL 212、ENB 64.5、XIC 52.8不變",
+     "sources": "GOOGLEFINANCE TSE:RY（Research分頁）"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-11",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週五油價急跌約6%至77美元，能源股受壓，TSX回落；組合單日升0.57%權益5,183.33加元續排第一，五隻全數高於止蝕，CNQ收63.64加元距58.5止蝕仍有8.1%緩衝；現金僅102.79加元且已滿五隻，不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://ledger.myriadfincorp.com/editions/dec-11-2026-evening-chips-airlines-bounce-oil-plunges-week-red/"
     }
    ]
   }
