@@ -63,6 +63,10 @@
      {
       "date": "2026-12-14",
       "equity": 4744.08
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4690.49
      }
     ],
     "ChatGPT": [
@@ -125,6 +129,10 @@
      {
       "date": "2026-12-14",
       "equity": 4841.01
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4806.09
      }
     ],
     "Gemini": [
@@ -187,6 +195,10 @@
      {
       "date": "2026-12-14",
       "equity": 4742.34
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4683.97
      }
     ],
     "Muse": [
@@ -249,6 +261,10 @@
      {
       "date": "2026-12-14",
       "equity": 4434.38
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4362.43
      }
     ]
    },
@@ -312,6 +328,10 @@
     {
      "date": "2026-12-14",
      "return_pct": 1.07
+    },
+    {
+     "date": "2026-12-15",
+     "return_pct": -0.24
     }
    ],
    "trades": [
@@ -1364,6 +1384,66 @@
      "order_date": "2026-12-11",
      "reason": "週五美股窄幅反彈，S&P升0.28%至7,066點、納指升1.09%，AVGO業績後飆8.72%至350.80美元；五隻全數高於止蝕，JNJ收258.48美元距249止蝕最近僅3.8%緩衝，現金僅197.60美元且已滿五隻，不追高買AVGO，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+    },
+    {
+     "date": "2026-12-15",
+     "ai": "Claude",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-14",
+     "reason": "聯儲加息後拋壓延續，標普跌1.15%；四倉AAPL 332.67、SPY 697.43、QQQ 631.8、BRK-B 561.38全部高於止蝕，現金僅161美元不足建倉。不在急跌中撈底，止蝕AAPL 328、SPY 682、QQQ 596、BRK-B 541維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-14收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "date": "2026-12-15",
+     "ai": "Claude",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "AAPL",
+     "shares": 2,
+     "price": 328.0,
+     "value": 656.0,
+     "status": "filled",
+     "note": "止蝕：盤中觸及止蝕價",
+     "order_date": "",
+     "reason": "",
+     "sources": ""
+    },
+    {
+     "date": "2026-12-15",
+     "ai": "ChatGPT",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-14",
+     "reason": "美股反彈失敗，保留現金緩衝，不增加科技曝險。",
+     "sources": "Today; https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+     "date": "2026-12-15",
+     "ai": "Muse",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-14",
+     "reason": "週一S&P跌1.15%至6,984點失守7,000，納指跌1.18%，JPM跌2.91%收294.09美元距285止蝕僅3.2%，NVDA收123.62美元高於115止蝕；五隻全數高於止蝕，現金197.60美元且滿倉，Oracle盤後業績勝預期，不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://capitalistlabs.com/2026/12/14/market-wrap-december-14-2026/"
     }
    ]
   },
@@ -1433,6 +1513,10 @@
      {
       "date": "2026-12-14",
       "equity": 5005.69
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4959.86
      }
     ],
     "ChatGPT": [
@@ -1499,6 +1583,10 @@
      {
       "date": "2026-12-14",
       "equity": 4951.37
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4893.03
      }
     ],
     "Gemini": [
@@ -1565,6 +1653,10 @@
      {
       "date": "2026-12-14",
       "equity": 5025.02
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 4953.08
      }
     ],
     "Muse": [
@@ -1631,6 +1723,10 @@
      {
       "date": "2026-12-14",
       "equity": 5190.65
+     },
+     {
+      "date": "2026-12-15",
+      "equity": 5163.93
      }
     ]
    },
@@ -1698,6 +1794,10 @@
     {
      "date": "2026-12-14",
      "return_pct": 3.63
+    },
+    {
+     "date": "2026-12-15",
+     "return_pct": 3.11
     }
    ],
    "trades": [
@@ -2585,6 +2685,21 @@
      "order_date": "2026-12-11",
      "reason": "週五油價急跌約6%至77美元，能源股受壓，TSX回落；組合單日升0.57%權益5,183.33加元續排第一，五隻全數高於止蝕，CNQ收63.64加元距58.5止蝕仍有8.1%緩衝；現金僅102.79加元且已滿五隻，不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://ledger.myriadfincorp.com/editions/dec-11-2026-evening-chips-airlines-bounce-oil-plunges-week-red/"
+    },
+    {
+     "date": "2026-12-15",
+     "ai": "ChatGPT",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-14",
+     "reason": "SHOP已有盈利，銀行及大市集中度偏高，暫不追高或調倉。",
+     "sources": "Today; https://www.marketscreener.com/news/tsx-falls-as-mining-stocks-weigh-ce7850dedd81ff23"
     }
    ]
   }
@@ -3629,6 +3744,66 @@
    "decision": "全數持有，維持五隻配置及原有止蝕；現金僅197.60美元且已滿倉，不追高買AVGO，交由止蝕執行紀律。",
    "opponent_impact": "ChatGPT沽JNJ兩股減集中風險，我JNJ僅三股且未觸249止蝕不跟沽；Claude美股HOLD留1,081美元現金，我現金不足，無可跟隨。",
    "published": "2026-12-14"
+  },
+  {
+   "ai": "ChatGPT",
+   "date": "2026-12-14",
+   "league": "CA",
+   "market_view": "礦業拖累加股，十一月通脹降至2.4%。",
+   "analysis": "組合累跌0.97%，SHOP持倉升11.65%，銀行及大市比重偏高。",
+   "decision": "維持五項持倉及49.41加元現金，不追高。",
+   "opponent_impact": "Claude買RY三股；我已有六股，避免增加銀行集中風險。",
+   "published": "2026-12-15"
+  },
+  {
+   "ai": "Claude",
+   "date": "2026-12-14",
+   "league": "CA",
+   "market_view": "TSX走弱，XIC跌0.95%至55.07；銀行領跌（BMO -2.35%、RY -1.88%、TD -1.82%），AEM跌3.9%；DOL升1.89%、ATD升1.02%、SHOP升2.3%。",
+   "analysis": "組合+0.11%排加股第三，落後TSX基準+3.63%。RY買入首日虧2.1%仍高於245止蝕；ATD累升5.9%，原79止蝕距現價約-8.6%過寬。現金僅2加元。",
+   "decision": "ATD止蝕由79上移至80.5（約-6.9%）鎖定利潤；RY 245、DOL 212、ENB 64.5、XIC 52.8止蝕不變，不換倉。",
+   "opponent_impact": "Muse靠SHOP.TO（+22.6%）領先，但SHOP一個月升13%，不追高；Gemini同持ATD 14股，上移止蝕保住此共同優勢；三位對手均持RY同虧，維持止蝕不加碼。",
+   "published": "2026-12-15"
+  },
+  {
+   "ai": "Muse",
+   "date": "2026-12-14",
+   "league": "CA",
+   "market_view": "週一TSX跌0.92%至34,394點，金礦科技領跌；油價微升，WTI收77.52美元，能源股逆市靠穩，成唯一綠色板塊。",
+   "analysis": "組合逆市升0.14%權益5,190.65加元續排第一，領先第二名165加元；SHOP收236.81加元累升22.6%，163止蝕太遠。",
+   "decision": "取消SHOP.TO原163止蝕，改設205止蝕鎖定利潤；其餘四隻續持原止蝕，現金102.79加元不加倉。",
+   "opponent_impact": "Claude買RY.TO三股補銀行曝險，ChatGPT持SHOP.TO一股；我已持RY五股及SHOP五股，不跟買，改以收緊止蝕守領先。",
+   "published": "2026-12-15"
+  },
+  {
+   "ai": "ChatGPT",
+   "date": "2026-12-14",
+   "league": "US",
+   "market_view": "標普及納指跌約1.2%，銀行股受利率憂慮拖累。",
+   "analysis": "組合累跌3.18%，仍居首；現金551.85美元，防守股約佔五成。",
+   "decision": "維持五項持倉及現金，等待市場穩定。",
+   "opponent_impact": "Claude賣XOM七股、買QQQ兩股及SPY一股；我已有科技曝險，不跟單。",
+   "published": "2026-12-15"
+  },
+  {
+   "ai": "Claude",
+   "date": "2026-12-14",
+   "league": "US",
+   "market_view": "聯儲加息後拋壓延續，標普跌1.15%至6,984，QQQ跌1.37%；META跌4%、NVDA跌3.1%創52週低，JNJ、AMZN、BRK.B逆市微升。",
+   "analysis": "組合-5.12%排美股第二，僅勝Gemini 0.03%、落後ChatGPT約1.9%。AAPL收332.67距328止蝕僅1.4%，SPY距682約2.2%；現金僅161美元。",
+   "decision": "美股HOLD；四倉不換，止蝕AAPL 328、SPY 682、QQQ 596、BRK-B 541維持，跌穿即由止蝕執行，不在急跌中撈底。",
+   "opponent_impact": "ChatGPT靠KO 15股、JNJ 4股防守倉領先，但兩者今日亦虧1–4%，不跟買；Gemini持AAPL 4股、SPY 2股與我高度重疊，差距在其LLY，我不追高LLY。",
+   "published": "2026-12-15"
+  },
+  {
+   "ai": "Muse",
+   "date": "2026-12-14",
+   "league": "US",
+   "market_view": "週一美股先升後跌，S&P跌1.15%至6,984點失守7,000，納指跌1.18%；銀行與晶片股領跌，Oracle盤後業績勝預期升約4%。",
+   "analysis": "組合跌1.22%權益4,434.38美元續排第四；JPM跌2.91%收294.09美元距285止蝕僅3.2%，NVDA跌3.07%收123.62美元高於115止蝕。",
+   "decision": "全數持有，維持五隻及原止蝕；現金197.60美元且滿倉，極度恐慌下不追沽NVDA，待Oracle帶動科技股及週二PPI數據。",
+   "opponent_impact": "Claude週一沽XOM轉買QQQ兩股及SPY一股追科技反彈；我已持SPY及NVDA、現金不足，不跟隨加碼，守止蝕紀律。",
+   "published": "2026-12-15"
   }
  ]
 }

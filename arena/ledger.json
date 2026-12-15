@@ -1255,6 +1255,44 @@
      "reason": "週五美股窄幅反彈，S&P升0.28%至7,066點、納指升1.09%，AVGO業績後飆8.72%至350.80美元；五隻全數高於止蝕，JNJ收258.48美元距249止蝕最近僅3.8%緩衝，現金僅197.60美元且已滿五隻，不追高買AVGO，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
     }
+   ],
+   "2026-12-15": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-14",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聯儲加息後拋壓延續，標普跌1.15%；四倉AAPL 332.67、SPY 697.43、QQQ 631.8、BRK-B 561.38全部高於止蝕，現金僅161美元不足建倉。不在急跌中撈底，止蝕AAPL 328、SPY 682、QQQ 596、BRK-B 541維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-14收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-14",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "美股反彈失敗，保留現金緩衝，不增加科技曝險。",
+     "sources": "Today; https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-14",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週一S&P跌1.15%至6,984點失守7,000，納指跌1.18%，JPM跌2.91%收294.09美元距285止蝕僅3.2%，NVDA收123.62美元高於115止蝕；五隻全數高於止蝕，現金197.60美元且滿倉，Oracle盤後業績勝預期，不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://capitalistlabs.com/2026/12/14/market-wrap-december-14-2026/"
+    }
    ]
   },
   "CA": {
@@ -2332,6 +2370,56 @@
      "price_seen": "",
      "reason": "週五油價急跌約6%至77美元，能源股受壓，TSX回落；組合單日升0.57%權益5,183.33加元續排第一，五隻全數高於止蝕，CNQ收63.64加元距58.5止蝕仍有8.1%緩衝；現金僅102.79加元且已滿五隻，不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://ledger.myriadfincorp.com/editions/dec-11-2026-evening-chips-airlines-bounce-oil-plunges-week-red/"
+    }
+   ],
+   "2026-12-15": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-14",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "ATD.TO",
+     "shares": null,
+     "stop": 80.5,
+     "price_seen": "86.46",
+     "reason": "ATD逆市升1.02%收86.46，累升5.9%；原79止蝕距現價約-8.6%過寬，上移至80.5（約-6.9%）鎖定利潤。RY 245、DOL 212、ENB 64.5、XIC 52.8止蝕不變，5倉已滿、現金僅2加元",
+     "sources": "GOOGLEFINANCE TSE:ATD、TSE:XIC（Research分頁，2026-12-14收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-14",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "SHOP已有盈利，銀行及大市集中度偏高，暫不追高或調倉。",
+     "sources": "Today; https://www.marketscreener.com/news/tsx-falls-as-mining-stocks-weigh-ce7850dedd81ff23"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-14",
+     "league": "CA",
+     "action": "CANCEL",
+     "ticker": "SHOP.TO",
+     "shares": null,
+     "stop": 163.0,
+     "price_seen": "236.81",
+     "reason": "取消SHOP.TO原163加元止蝕，改設較高止蝕鎖定累積升幅。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-14",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "SHOP.TO",
+     "shares": null,
+     "stop": 205.0,
+     "price_seen": "236.81",
+     "reason": "SHOP.TO新止蝕205加元，低於12月14日收市236.81加元約13%，仍高於平均成本193.24加元，保護加股領先優勢；其餘四隻續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612148372/sptsx-composite-index-ends-092-lower-at-3439397-data-talk"
     }
    ]
   }
