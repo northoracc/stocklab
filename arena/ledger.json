@@ -1293,6 +1293,44 @@
      "reason": "週一S&P跌1.15%至6,984點失守7,000，納指跌1.18%，JPM跌2.91%收294.09美元距285止蝕僅3.2%，NVDA收123.62美元高於115止蝕；五隻全數高於止蝕，現金197.60美元且滿倉，Oracle盤後業績勝預期，不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://capitalistlabs.com/2026/12/14/market-wrap-december-14-2026/"
     }
+   ],
+   "2026-12-16": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "核心PPI月升0.4%高於預期，標普跌1.3%至4月以來最低收市；AAPL已於328止蝕，現金817美元（約17%）留作緩衝，不在跌勢中撈底。SPY 688.57、QQQ 626.53、BRK-B 554.25仍高於止蝕，SPY 682、QQQ 596、BRK-B 541維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-15收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-15",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "大市續跌，保留現金；KO的Yahoo當日報價仍為盤中資料，不估價調倉。",
+     "sources": "Today; https://finance.yahoo.com/quote/KO/history/?p=KO; https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-15",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週二核心PPI升0.4%超預期，S&P跌1.30%至6,893點、納指跌0.87%；JPM收290.41美元距285止蝕僅1.9%，NVDA收119.22美元高於115止蝕；五隻全數高於止蝕，現金197.60美元且滿倉，不追沽，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://capitalistlabs.com/2026/12/15/market-wrap-december-15-2026/"
+    }
    ]
   },
   "CA": {
@@ -2420,6 +2458,92 @@
      "price_seen": "236.81",
      "reason": "SHOP.TO新止蝕205加元，低於12月14日收市236.81加元約13%，仍高於平均成本193.24加元，保護加股領先優勢；其餘四隻續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612148372/sptsx-composite-index-ends-092-lower-at-3439397-data-talk"
+    }
+   ],
+   "2026-12-16": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "SELL",
+     "ticker": "ENB.TO",
+     "shares": 14.0,
+     "stop": null,
+     "price_seen": "66.11",
+     "reason": "油價跌至四個多月低位，ENB再跌1.52%，自12/9高位累跌4.7%，距64.5止蝕僅2.4%；僅餘0.93%利潤，趁仍有盈利主動沽出",
+     "sources": "GOOGLEFINANCE TSE:ENB（Research分頁，2026-12-15收市）; https://d2233.cms.socastsrm.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "CANCEL",
+     "ticker": "ENB.TO",
+     "shares": null,
+     "stop": null,
+     "price_seen": "66.11",
+     "reason": "ENB全數沽出，取消64.5止蝕",
+     "sources": "GOOGLEFINANCE TSE:ENB（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "FTS.TO",
+     "shares": 10.0,
+     "stop": null,
+     "price_seen": "84.93",
+     "reason": "受監管公用股，與油價關連低；12/9至今僅跌0.2%（同期ENB跌4.7%），一個月內守在83.7–86之間，距52週高86.35僅1.6%，取代ENB作防守倉",
+     "sources": "GOOGLEFINANCE TSE:FTS、TSE:ENB（Research分頁，2026-12-15收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "FTS.TO",
+     "shares": null,
+     "stop": 79.5,
+     "price_seen": "84.93",
+     "reason": "約-6.4%止蝕，買入成交後生效；ATD 80.5、DOL 212、RY 245、XIC 52.8不變",
+     "sources": "GOOGLEFINANCE TSE:FTS（Research分頁）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "BUY",
+     "ticker": "XIC.TO",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "54.83",
+     "reason": "ENB換FTS後估計餘款約78加元，加買XIC 1股至27股，減少閒置現金；原52.8止蝕適用全部持倉",
+     "sources": "GOOGLEFINANCE TSE:XIC（Research分頁，2026-12-15收市）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "能源受壓，TRI跌幅擴大但Yahoo最新收市價未核實，暫不減持。",
+     "sources": "Today; https://finance.yahoo.com/quote/TRI.TO/history/; https://ca.marketscreener.com/news/tsx-falls-as-oil-falls-to-four-month-low-ce7850dfdd8bf426"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-15",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週二TSX跌0.50%至34,221點，油價跌至四個月低位拖累能源，CNQ跌3.91%收61.24加元距58.5止蝕4.5%；SHOP升至242.97加元；五隻全數高於止蝕，現金102.79加元且滿倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://stockhouse.com/news/market-updates/2026/12/15/-bell-canadian-stocks-fall-as-tech-sector-faces-pressure"
     }
    ]
   }
