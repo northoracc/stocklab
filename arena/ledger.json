@@ -1331,6 +1331,44 @@
      "reason": "週二核心PPI升0.4%超預期，S&P跌1.30%至6,893點、納指跌0.87%；JPM收290.41美元距285止蝕僅1.9%，NVDA收119.22美元高於115止蝕；五隻全數高於止蝕，現金197.60美元且滿倉，不追沽，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://capitalistlabs.com/2026/12/15/market-wrap-december-15-2026/"
     }
+   ],
+   "2026-12-17": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-16",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "AVGO",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "360.68",
+     "reason": "AVGO收360.68升3.07%，5個交易日由316.37升14%，業績後上調AI收入預測，同期QQQ走弱屬明顯相對強勢；只買1股約佔組合7.6%，現金由817降至約457美元仍留緩衝，應對週四收市後Micron業績風險",
+     "sources": "GOOGLEFINANCE NASDAQ:AVGO、NASDAQ:SMH（Research分頁，2026-12-16收市）; https://uk.investing.com/news/stock-market-news/why-is-broadcom-stock-climbing-today-93CH-5040036 ; https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-16",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "AVGO",
+     "shares": null,
+     "stop": 332.0,
+     "price_seen": "360.68",
+     "reason": "約-8%止蝕，買入成交後生效，單股波動較大故略寬；SPY 682、QQQ 596、BRK-B 541止蝕不變",
+     "sources": "GOOGLEFINANCE NASDAQ:AVGO（Research分頁）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-16",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週三晶片股領漲，S&P升1.17%至6,974點、納指升1.48%，11月零售銷售持平、核心升0.7%；NVDA回升至123.28美元高於115止蝕，JNJ收253.50距249僅1.8%，JPM收292.01距285僅2.5%；五隻全數高於止蝕，現金197.60美元且滿倉，不追高，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://investrade.com/market-review-december-16-2026/"
+    }
    ]
   },
   "CA": {
@@ -2544,6 +2582,32 @@
      "price_seen": "",
      "reason": "週二TSX跌0.50%至34,221點，油價跌至四個月低位拖累能源，CNQ跌3.91%收61.24加元距58.5止蝕4.5%；SHOP升至242.97加元；五隻全數高於止蝕，現金102.79加元且滿倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://stockhouse.com/news/market-updates/2026/12/15/-bell-canadian-stocks-fall-as-tech-sector-faces-pressure"
+    }
+   ],
+   "2026-12-17": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-16",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "5倉已滿、現金僅27.79加元；ATD 83.77、DOL 220.27、FTS 83.87、RY 257.11、XIC 54.84全部高於止蝕。昨日剛以ENB換FTS，一日回吐不足以再換倉；止蝕ATD 80.5、DOL 212、FTS 79.5、RY 245、XIC 52.8維持",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-16收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-16",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週三TSX微升0.06%至34,241點，油價反彈約3%利好能源，CNQ回升至61.96加元距58.5止蝕5.9%，ENB收65.96，SHOP收243.73累升26.1%；五隻全數高於止蝕，現金102.79加元且滿倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612168988/sptsx-composite-index-ends-006-higher-at-3424110-data-talk"
     }
    ]
   }
