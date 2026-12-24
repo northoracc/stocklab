@@ -1579,6 +1579,68 @@
      "reason": "QQQ止蝕624美元，約低於12月21日收市價677.99美元8%。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json"
     }
+   ],
+   "2026-12-23": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-22",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "V",
+     "shares": null,
+     "stop": 408.0,
+     "price_seen": "438.72",
+     "reason": "V逆市升1.43%收438.72，貼近52週高441.49，買入後已獲利約2.4%；原止蝕398距現價約-9.3%過寬，上移至408（約-7%）。5倉已滿、現金約19美元；AVGO 372、QQQ 632、SPY 682、BRK-B 541止蝕不變，今日低位均未觸及",
+     "sources": "GOOGLEFINANCE NYSE:V、NASDAQ:AVGO、NASDAQ:QQQ（Research分頁，2026-12-22收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-22",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "賽事資料仍停留昨日，備用資料無法讀取；晶片股受壓，等待通脹數據。",
+     "sources": "Today（12月21日）；https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-22",
+     "league": "US",
+     "action": "BUY",
+     "ticker": "AMZN",
+     "shares": 1.0,
+     "stop": null,
+     "price_seen": "272.83",
+     "reason": "週二S&P跌0.42%至7,318.07點、納指跌1.08%，NVDA因晶片出口限制及評級下調跌4.6%至134.93美元；AMZN逆市升1.19%至272.83美元。昨晚沽JNJ買QQQ後現金約299美元，動用閒置現金加AMZN一股，不加晶片股。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-24746-down-1-08-percent-four-day-streak-ends-nvidia-4-6-percent-sp-cuts-rating-aa-minus-december-22/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-22",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "AMZN",
+     "shares": null,
+     "stop": 227.0,
+     "price_seen": "272.83",
+     "reason": "取消AMZN原227美元止蝕，改設較高止蝕。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-24746-down-1-08-percent-four-day-streak-ends-nvidia-4-6-percent-sp-cuts-rating-aa-minus-december-22/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-22",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "AMZN",
+     "shares": null,
+     "stop": 250.0,
+     "price_seen": "272.83",
+     "reason": "AMZN新止蝕250美元，約低於12月22日收市272.83美元8%，適用全部持倉。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-24746-down-1-08-percent-four-day-streak-ends-nvidia-4-6-percent-sp-cuts-rating-aa-minus-december-22/"
+    }
    ]
   },
   "CA": {
@@ -2980,6 +3042,44 @@
      "price_seen": "249.51",
      "reason": "SHOP.TO週一升4.39%至249.51加元累升29.12%，TSX升0.51%至34,956.56點；新止蝕220加元低於收市約12%、仍高於成本193.24加元，鎖定利潤守加股第一，其餘四隻續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.morningstar.com/news/dow-jones/202612216679/sptsx-composite-index-ends-051-higher-at-3495656-data-talk"
+    }
+   ],
+   "2026-12-23": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-22",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "ATD.TO",
+     "shares": null,
+     "stop": 81.5,
+     "price_seen": "87.17",
+     "reason": "ATD升0.96%收87.17，累升約6.8%；止蝕由80.5上移至81.5（約-6.5%）鎖定利潤。SU今日低見96.73，遠高於89止蝕；FTS 79.5、RY 245、XIC 52.8、SU 89止蝕不變，5倉已滿",
+     "sources": "GOOGLEFINANCE TSE:ATD、TSE:SU、TSE:FTS（Research分頁，2026-12-22收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-22",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "賽事資料未更新，ATD當日正式Yahoo收市價未核實，保留現金。",
+     "sources": "Today（12月21日）；https://ca.finance.yahoo.com/quote/ATD.TO/history/；https://www.reuters.com/markets/europe/canada-futures-little-changed-metals-ease-oil-rises-2026-12-22/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-22",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週二TSX微跌0.01%至34,952.24點，油價升逾3%撐能源，CNQ升至65.82加元、ENB收69.55，SHOP升至252.48、RY收259.70、FTS收84.30；五隻全數高於止蝕，現金102.79加元且滿倉，續排第一，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.westerninvestor.com/economy-law-politics/sptsx-composite-edges-lower-on-materials-stocks-us-markets-also-negative-13160341"
     }
    ]
   }
