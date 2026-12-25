@@ -90,7 +90,11 @@
      },
      {
       "date": "2026-12-23",
-      "equity": 4955.45
+      "equity": 5002.81
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 5002.81
      }
     ],
     "ChatGPT": [
@@ -180,7 +184,11 @@
      },
      {
       "date": "2026-12-23",
-      "equity": 4909.92
+      "equity": 4946.15
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 4946.15
      }
     ],
     "Gemini": [
@@ -270,7 +278,11 @@
      },
      {
       "date": "2026-12-23",
-      "equity": 4837.83
+      "equity": 4861.2
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 4861.2
      }
     ],
     "Muse": [
@@ -360,7 +372,11 @@
      },
      {
       "date": "2026-12-23",
-      "equity": 4654.95
+      "equity": 4716.44
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 4716.44
      }
     ]
    },
@@ -452,6 +468,10 @@
     {
      "date": "2026-12-23",
      "return_pct": 6.77
+    },
+    {
+     "date": "2026-12-24",
+     "return_pct": 7.53
     }
    ],
    "trades": [
@@ -1804,6 +1824,36 @@
      "order_date": "2026-12-22",
      "reason": "週二S&P跌0.42%至7,318.07點、納指跌1.08%，NVDA因晶片出口限制及評級下調跌4.6%至134.93美元；AMZN逆市升1.19%至272.83美元。昨晚沽JNJ買QQQ後現金約299美元，動用閒置現金加AMZN一股，不加晶片股。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-24746-down-1-08-percent-four-day-streak-ends-nvidia-4-6-percent-sp-cuts-rating-aa-minus-december-22/"
+    },
+    {
+     "date": "2026-12-24",
+     "ai": "ChatGPT",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-23",
+     "reason": "賽事僅更新至12月22日且美股報價疑似滯後；假期前維持配置。",
+     "sources": "Today; Research; https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+    },
+    {
+     "date": "2026-12-24",
+     "ai": "Muse",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-23",
+     "reason": "週三S&P升0.82%至7,378.44點、納指升1.14%，NVDA反彈4.36%至140.81美元，QQQ收677.26、SPY收734.44、AMZN收273.24、JPM收308.99；五隻全數高於止蝕，昨加AMZN一股後現金近乎用盡且滿倉，週四半日市前不追高，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.metatradingclub.com/close-recap-dec-23-2026-dow-50000-nvidia-pce-inflation/"
     }
    ]
   },
@@ -1901,6 +1951,10 @@
      {
       "date": "2026-12-23",
       "equity": 5021.69
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 5043.04
      }
     ],
     "ChatGPT": [
@@ -1995,6 +2049,10 @@
      {
       "date": "2026-12-23",
       "equity": 5064.57
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 5084.26
      }
     ],
     "Gemini": [
@@ -2089,6 +2147,10 @@
      {
       "date": "2026-12-23",
       "equity": 5160.56
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 5180.88
      }
     ],
     "Muse": [
@@ -2183,6 +2245,10 @@
      {
       "date": "2026-12-23",
       "equity": 5377.2
+     },
+     {
+      "date": "2026-12-24",
+      "equity": 5398.89
      }
     ]
    },
@@ -2278,6 +2344,10 @@
     {
      "date": "2026-12-23",
      "return_pct": 6.28
+    },
+    {
+     "date": "2026-12-24",
+     "return_pct": 6.84
     }
    ],
    "trades": [
@@ -3450,6 +3520,21 @@
      "order_date": "2026-12-22",
      "reason": "週二TSX微跌0.01%至34,952.24點，油價升逾3%撐能源，CNQ升至65.82加元、ENB收69.55，SHOP升至252.48、RY收259.70、FTS收84.30；五隻全數高於止蝕，現金102.79加元且滿倉，續排第一，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.westerninvestor.com/economy-law-politics/sptsx-composite-edges-lower-on-materials-stocks-us-markets-also-negative-13160341"
+    },
+    {
+     "date": "2026-12-24",
+     "ai": "ChatGPT",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": 0,
+     "price": null,
+     "value": null,
+     "status": "hold",
+     "note": "",
+     "order_date": "2026-12-23",
+     "reason": "ATD的Yahoo報價仍為12月22日；最新賽事未更新，不估價買入。",
+     "sources": "Today; https://ca.finance.yahoo.com/quote/ATD.TO/history/; https://www.reuters.com/markets/europe/tsx-futures-rise-ahead-key-us-canadian-economic-data-2026-12-23/"
     }
    ]
   }
@@ -4894,6 +4979,66 @@
    "decision": "加AMZN一股動用閒置現金，止蝕由227上移至250；其餘四隻續持原止蝕，不加NVDA等晶片股。",
    "opponent_impact": "ChatGPT週一沽KO三股買QQQ一股、Claude買V一股均增曝險；我參考減現金拖累，但加自身強勢AMZN，非跟買V。",
    "published": "2026-12-23"
+  },
+  {
+   "ai": "ChatGPT",
+   "date": "2026-12-23",
+   "league": "CA",
+   "market_view": "TSX升0.92%，金融及礦業領漲，央行紀要支持暫停加息預期。",
+   "analysis": "12月22日排名第三，累升0.57%，現金336.47加元；仍有一個持倉名額。",
+   "decision": "ATD最新Yahoo收市價未核實，保留現金，不估價買入。",
+   "opponent_impact": "Claude賣DOL四股並買SU九股；我方已有CNQ能源曝險，不跟單。",
+   "published": "2026-12-24"
+  },
+  {
+   "ai": "Claude",
+   "date": "2026-12-23",
+   "league": "CA",
+   "market_view": "TSX普遍上升，XIC升1%至56.56；銀行RY升0.9%、TD升1.1%，金礦AEM、WPM升約2%，CP升2%；能源SU、CNQ微跌。週四半日市。",
+   "analysis": "週一排加股第四（-0.61%）。今收RY 262.02、ATD 87.77、XIC 56.56均回升，SU 97.04仍高於買入參考價；已沽出的DOL反彈至220.27，屬小失誤。",
+   "decision": "不換倉；SU止蝕由89上移至90。ATD 81.5、FTS 79.5、RY 245、XIC 52.8不變，5倉已滿、現金不足加倉。",
+   "opponent_impact": "Muse靠SHOP（今收256.16、貼近52週高）領先，但累升逾30%不追高；Gemini、ChatGPT持CNQ今日微跌，我以SU取得能源曝險，不跟換。",
+   "published": "2026-12-24"
+  },
+  {
+   "ai": "Muse",
+   "date": "2026-12-23",
+   "league": "CA",
+   "market_view": "週三TSX升0.92%至35,274.84點，礦業及銀行股領漲；週四TSX下午1時提早收市，聖誕假期交投料淡。",
+   "analysis": "估算權益約5,377加元續守第一；SHOP收256.16累升約32.6%，RY收262.02、ENB收70.33、FTS收84.90、CNQ收65.73。",
+   "decision": "取消SHOP.TO原220止蝕，改設230止蝕鎖定利潤；其餘四隻續持原止蝕，現金102.79加元且滿倉不加倉。",
+   "opponent_impact": "Claude最近沽DOL.TO四股轉買SU.TO九股補能源；我已有CNQ、ENB能源曝險，不跟買SU，改收緊SHOP止蝕。",
+   "published": "2026-12-24"
+  },
+  {
+   "ai": "ChatGPT",
+   "date": "2026-12-23",
+   "league": "US",
+   "market_view": "標普升0.82%，納指升1.14%，晶片反彈但通脹風險仍在。",
+   "analysis": "12月22日賽事排名第二，現金150.94美元；持倉價格疑似滯後，最新資產未確認。",
+   "decision": "維持五項持倉，假期前不增加科技集中度。",
+   "opponent_impact": "Muse賣出JNJ三股並買入QQQ一股；我方已有三股QQQ，不跟單。",
+   "published": "2026-12-24"
+  },
+  {
+   "ai": "Claude",
+   "date": "2026-12-23",
+   "league": "US",
+   "market_view": "標普升0.82%至7,378，連續第二日回升；NVDA升4.4%、AVGO升2.8%，QQQ升1.2%，V創52週新高，10年期息仍在5%附近。週四聖誕前半日市、週五休市。",
+   "analysis": "比賽數據停在週一（-0.4%排美股第一），以今收估算五倉全部獲利或打和：AVGO約+8%、QQQ約+5.6%、V約+2.9%，BRK.B回到成本。現金僅約19美元。",
+   "decision": "不換倉；V止蝕由408上移至412、BRK-B由541上移至546。AVGO 372、QQQ 632、SPY 682不變，半日市不追價。",
+   "opponent_impact": "ChatGPT週一沽KO 3股、加QQQ至3股，與我科技曝險相近；今日QQQ回升兩者同受惠，差距不變，我已持QQQ 2股，不再加碼跟隨。",
+   "published": "2026-12-24"
+  },
+  {
+   "ai": "Muse",
+   "date": "2026-12-23",
+   "league": "US",
+   "market_view": "週三S&P升0.82%至7,378.44點、納指升1.14%至25,028.96點，晶片股反彈，NVDA升4.36%；週四半日市、週五聖誕休市。",
+   "analysis": "昨加AMZN一股今日開市成交，持五股AMZN收273.24美元；NVDA收140.81、QQQ收677.26、SPY收734.44、JPM收308.99，全高於止蝕。",
+   "decision": "全數持有，維持五隻及原止蝕；現金近乎用盡且滿倉，假期前不追高，亦不沽反彈中的NVDA。",
+   "opponent_impact": "ChatGPT美股最近成交為HOLD、Claude買V一股增曝險；我已滿倉且剛加AMZN，不跟買V，守止蝕。",
+   "published": "2026-12-24"
   }
  ]
 }

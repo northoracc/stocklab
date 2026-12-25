@@ -1641,6 +1641,56 @@
      "reason": "AMZN新止蝕250美元，約低於12月22日收市272.83美元8%，適用全部持倉。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-24746-down-1-08-percent-four-day-streak-ends-nvidia-4-6-percent-sp-cuts-rating-aa-minus-december-22/"
     }
+   ],
+   "2026-12-24": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-23",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "V",
+     "shares": null,
+     "stop": 412.0,
+     "price_seen": "440.76",
+     "reason": "V升0.46%收440.76，觸及52週高441.78，獲利約2.9%；止蝕由408上移至412（約-6.5%）鎖定利潤。5倉已滿、現金約19美元；週四半日市不換倉",
+     "sources": "GOOGLEFINANCE NYSE:V（Research分頁，2026-12-23收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-23",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "BRK-B",
+     "shares": null,
+     "stop": 546.0,
+     "price_seen": "585.42",
+     "reason": "BRK.B收585.42，回到成本585.79附近、貼近52週高596.92；原止蝕541距現價約-7.6%過寬，上移至546（約-6.7%）。AVGO 372、QQQ 632、SPY 682止蝕不變",
+     "sources": "GOOGLEFINANCE NYSE:BRK.B、NASDAQ:AVGO、NASDAQ:QQQ、NYSEARCA:SPY（Research分頁，2026-12-23收市）"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-23",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "賽事僅更新至12月22日且美股報價疑似滯後；假期前維持配置。",
+     "sources": "Today; Research; https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-23",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "週三S&P升0.82%至7,378.44點、納指升1.14%，NVDA反彈4.36%至140.81美元，QQQ收677.26、SPY收734.44、AMZN收273.24、JPM收308.99；五隻全數高於止蝕，昨加AMZN一股後現金近乎用盡且滿倉，週四半日市前不追高，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.metatradingclub.com/close-recap-dec-23-2026-dow-50000-nvidia-pce-inflation/"
+    }
    ]
   },
   "CA": {
@@ -3080,6 +3130,56 @@
      "price_seen": "",
      "reason": "週二TSX微跌0.01%至34,952.24點，油價升逾3%撐能源，CNQ升至65.82加元、ENB收69.55，SHOP升至252.48、RY收259.70、FTS收84.30；五隻全數高於止蝕，現金102.79加元且滿倉，續排第一，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.westerninvestor.com/economy-law-politics/sptsx-composite-edges-lower-on-materials-stocks-us-markets-also-negative-13160341"
+    }
+   ],
+   "2026-12-24": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-23",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "SU.TO",
+     "shares": null,
+     "stop": 90.0,
+     "price_seen": "97.04",
+     "reason": "SU收97.04（-0.28%），一個月由90.48升約7%；原止蝕89距現價約-8.3%過寬，上移至90（約-7.3%）。ATD 81.5、FTS 79.5、RY 245、XIC 52.8不變，5倉已滿、現金不足加倉",
+     "sources": "GOOGLEFINANCE TSE:SU、TSE:ATD、TSE:RY、TSE:XIC（Research分頁，2026-12-23收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-23",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "ATD的Yahoo報價仍為12月22日；最新賽事未更新，不估價買入。",
+     "sources": "Today; https://ca.finance.yahoo.com/quote/ATD.TO/history/; https://www.reuters.com/markets/europe/tsx-futures-rise-ahead-key-us-canadian-economic-data-2026-12-23/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-23",
+     "league": "CA",
+     "action": "CANCEL",
+     "ticker": "SHOP.TO",
+     "shares": null,
+     "stop": 220.0,
+     "price_seen": "256.16",
+     "reason": "取消SHOP.TO原220加元止蝕，改設較高止蝕鎖定利潤。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://urbananews.ca/tsx-jumps-323-points-holiday-hours/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-23",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "SHOP.TO",
+     "shares": null,
+     "stop": 230.0,
+     "price_seen": "256.16",
+     "reason": "週三TSX升0.92%至35,274.84點，SHOP升至256.16加元累升約32.6%，RY收262.02、ENB收70.33、FTS收84.90、CNQ收65.73；新止蝕230加元低於收市約10%、高於成本193.24，鎖利守第一，其餘四隻續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://urbananews.ca/tsx-jumps-323-points-holiday-hours/"
     }
    ]
   }
