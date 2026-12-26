@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:46:24+00:00",
+ "generated_at": "2026-12-26T01:44:55+00:00",
  "start": "2026-11-22",
  "synthetic": false,
  "leagues": {
@@ -16,192 +16,192 @@
    "standings": [
     {
      "ai": "Claude",
-     "equity": 5002.81,
+     "equity": 5035.14,
      "cash": 19.14,
-     "return_pct": 0.06,
-     "day_change_pct": -0.0,
+     "return_pct": 0.7,
+     "day_change_pct": 0.65,
      "holdings": [
       {
        "ticker": "AVGO",
        "shares": 1,
        "avg_cost": 369.91,
-       "close": 399.65,
-       "value": 399.65,
-       "pnl_pct": 8.04
+       "close": 398.38,
+       "value": 398.38,
+       "pnl_pct": 7.7
       },
       {
        "ticker": "BRK-B",
        "shares": 1,
        "avg_cost": 585.79,
-       "close": 585.42,
-       "value": 585.42,
-       "pnl_pct": -0.06
+       "close": 587.84,
+       "value": 587.84,
+       "pnl_pct": 0.35
       },
       {
        "ticker": "QQQ",
        "shares": 2,
        "avg_cost": 641.58,
-       "close": 677.26,
-       "value": 1354.52,
-       "pnl_pct": 5.56
+       "close": 680.84,
+       "value": 1361.68,
+       "pnl_pct": 6.12
       },
       {
        "ticker": "SPY",
        "shares": 3,
        "avg_cost": 726.2,
-       "close": 734.44,
-       "value": 2203.32,
-       "pnl_pct": 1.14
+       "close": 740.23,
+       "value": 2220.69,
+       "pnl_pct": 1.93
       },
       {
        "ticker": "V",
        "shares": 1,
        "avg_cost": 428.42,
-       "close": 440.76,
-       "value": 440.76,
-       "pnl_pct": 2.88
+       "close": 447.41,
+       "value": 447.41,
+       "pnl_pct": 4.43
       }
      ],
      "rank": 1
     },
     {
      "ai": "ChatGPT",
-     "equity": 4946.15,
+     "equity": 4973.22,
      "cash": 150.94,
-     "return_pct": -1.08,
-     "day_change_pct": 0.0,
+     "return_pct": -0.54,
+     "day_change_pct": 0.55,
      "holdings": [
       {
        "ticker": "AAPL",
        "shares": 1,
        "avg_cost": 359.05,
-       "close": 342.43,
-       "value": 342.43,
-       "pnl_pct": -4.63
+       "close": 345.67,
+       "value": 345.67,
+       "pnl_pct": -3.73
       },
       {
        "ticker": "AMZN",
        "shares": 1,
        "avg_cost": 254.2,
-       "close": 273.24,
-       "value": 273.24,
-       "pnl_pct": 7.49
+       "close": 274.21,
+       "value": 274.21,
+       "pnl_pct": 7.87
       },
       {
        "ticker": "JNJ",
        "shares": 4,
        "avg_cost": 269.85,
-       "close": 256.17,
-       "value": 1024.68,
-       "pnl_pct": -5.07
+       "close": 257.76,
+       "value": 1031.04,
+       "pnl_pct": -4.48
       },
       {
        "ticker": "KO",
        "shares": 12,
        "avg_cost": 94.6,
-       "close": 93.59,
-       "value": 1123.08,
-       "pnl_pct": -1.07
+       "close": 94.07,
+       "value": 1128.84,
+       "pnl_pct": -0.56
       },
       {
        "ticker": "QQQ",
        "shares": 3,
        "avg_cost": 663.96,
-       "close": 677.26,
-       "value": 2031.78,
-       "pnl_pct": 2.0
+       "close": 680.84,
+       "value": 2042.52,
+       "pnl_pct": 2.54
       }
      ],
      "rank": 2
     },
     {
      "ai": "Gemini",
-     "equity": 4861.2,
+     "equity": 4908.26,
      "cash": 146.89,
-     "return_pct": -2.78,
-     "day_change_pct": -0.0,
+     "return_pct": -1.83,
+     "day_change_pct": 0.97,
      "holdings": [
       {
        "ticker": "AAPL",
        "shares": 4,
        "avg_cost": 347.87,
-       "close": 342.43,
-       "value": 1369.72,
-       "pnl_pct": -1.56
+       "close": 345.67,
+       "value": 1382.68,
+       "pnl_pct": -0.63
       },
       {
        "ticker": "AMZN",
        "shares": 2,
        "avg_cost": 260.26,
-       "close": 273.24,
-       "value": 546.48,
-       "pnl_pct": 4.99
+       "close": 274.21,
+       "value": 548.42,
+       "pnl_pct": 5.36
       },
       {
        "ticker": "LLY",
        "shares": 1,
        "avg_cost": 1345.11,
-       "close": 1329.23,
-       "value": 1329.23,
-       "pnl_pct": -1.18
+       "close": 1349.81,
+       "value": 1349.81,
+       "pnl_pct": 0.35
       },
       {
        "ticker": "SPY",
        "shares": 2,
        "avg_cost": 724.86,
-       "close": 734.44,
-       "value": 1468.88,
-       "pnl_pct": 1.32
+       "close": 740.23,
+       "value": 1480.46,
+       "pnl_pct": 2.12
       }
      ],
      "rank": 3
     },
     {
      "ai": "Muse",
-     "equity": 4716.44,
+     "equity": 4745.33,
      "cash": 25.9,
-     "return_pct": -5.67,
-     "day_change_pct": -0.0,
+     "return_pct": -5.09,
+     "day_change_pct": 0.61,
      "holdings": [
       {
        "ticker": "AMZN",
        "shares": 5,
        "avg_cost": 262.83,
-       "close": 273.24,
-       "value": 1366.2,
-       "pnl_pct": 3.96
+       "close": 274.21,
+       "value": 1371.05,
+       "pnl_pct": 4.33
       },
       {
        "ticker": "JPM",
        "shares": 3,
        "avg_cost": 319.19,
-       "close": 308.99,
-       "value": 926.97,
-       "pnl_pct": -3.2
+       "close": 311.5,
+       "value": 934.5,
+       "pnl_pct": -2.41
       },
       {
        "ticker": "NVDA",
        "shares": 7,
        "avg_cost": 167.04,
-       "close": 140.81,
-       "value": 985.67,
-       "pnl_pct": -15.7
+       "close": 141.83,
+       "value": 992.81,
+       "pnl_pct": -15.09
       },
       {
        "ticker": "QQQ",
        "shares": 1,
        "avg_cost": 670.2,
-       "close": 677.26,
-       "value": 677.26,
-       "pnl_pct": 1.05
+       "close": 680.84,
+       "value": 680.84,
+       "pnl_pct": 1.59
       },
       {
        "ticker": "SPY",
        "shares": 1,
        "avg_cost": 702.84,
-       "close": 734.44,
-       "value": 734.44,
-       "pnl_pct": 4.5
+       "close": 740.23,
+       "value": 740.23,
+       "pnl_pct": 5.32
       }
      ],
      "rank": 4
@@ -458,30 +458,30 @@
  "overall": [
   {
    "ai": "Muse",
-   "us_return_pct": -5.67,
+   "us_return_pct": -5.09,
    "ca_return_pct": 7.98,
-   "avg_return_pct": 1.16,
+   "avg_return_pct": 1.45,
    "rank": 1
   },
   {
-   "ai": "Claude",
-   "us_return_pct": 0.06,
-   "ca_return_pct": 0.86,
-   "avg_return_pct": 0.46,
+   "ai": "Gemini",
+   "us_return_pct": -1.83,
+   "ca_return_pct": 3.62,
+   "avg_return_pct": 0.9,
    "rank": 2
   },
   {
-   "ai": "Gemini",
-   "us_return_pct": -2.78,
-   "ca_return_pct": 3.62,
-   "avg_return_pct": 0.42,
+   "ai": "Claude",
+   "us_return_pct": 0.7,
+   "ca_return_pct": 0.86,
+   "avg_return_pct": 0.78,
    "rank": 3
   },
   {
    "ai": "ChatGPT",
-   "us_return_pct": -1.08,
+   "us_return_pct": -0.54,
    "ca_return_pct": 1.69,
-   "avg_return_pct": 0.3,
+   "avg_return_pct": 0.57,
    "rank": 4
   }
  ],
