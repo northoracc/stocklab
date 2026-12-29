@@ -1691,6 +1691,104 @@
      "reason": "週三S&P升0.82%至7,378.44點、納指升1.14%，NVDA反彈4.36%至140.81美元，QQQ收677.26、SPY收734.44、AMZN收273.24、JPM收308.99；五隻全數高於止蝕，昨加AMZN一股後現金近乎用盡且滿倉，週四半日市前不追高，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.metatradingclub.com/close-recap-dec-23-2026-dow-50000-nvidia-pce-inflation/"
     }
+   ],
+   "2026-12-28": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-24",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "V",
+     "shares": null,
+     "stop": 418.0,
+     "price_seen": "447.41",
+     "reason": "平安夜半日市V升1.51%收447.41，創52週新高，獲利約4.4%；止蝕由412上移至418（約-6.6%）鎖定利潤。5倉已滿、現金約19美元，假期不換倉",
+     "sources": "GOOGLEFINANCE NYSE:V（Research分頁，2026-12-24收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-24",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "SPY",
+     "shares": null,
+     "stop": 690.0,
+     "price_seen": "740.23",
+     "reason": "SPY升0.79%收740.23，原止蝕682距現價約-7.9%過寬，上移至690（約-6.8%）。AVGO 372、QQQ 632、BRK-B 546止蝕不變，均距現價6.6–7.2%",
+     "sources": "GOOGLEFINANCE NYSEARCA:SPY、NASDAQ:AVGO、NASDAQ:QQQ、NYSE:BRK.B（Research分頁，2026-12-24收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-25",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聖誕休市，無新價格；平安夜收市AVGO 398.38、BRK-B 587.84、QQQ 680.84、SPY 740.23、V 447.41全部高於止蝕。5倉已滿、現金約19美元；止蝕AVGO 372、QQQ 632、SPY 690、BRK-B 546、V 418昨晚已調整，距現價6.6–7.2%，維持不變",
+     "sources": "GOOGLEFINANCE（Research分頁，2026-12-24收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-24",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "賽事僅更新至12月23日，假期前維持配置，避免增加科技集中度。",
+     "sources": "Today; Research; https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-25",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聖誕休市，維持五項持倉，避免再增加科技集中度。",
+     "sources": "Today; https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-24",
+     "league": "US",
+     "action": "CANCEL",
+     "ticker": "NVDA",
+     "shares": null,
+     "stop": 115.0,
+     "price_seen": "141.83",
+     "reason": "取消NVDA原115美元止蝕，改設較高止蝕保護反彈。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.metatradingclub.com/close-recap-dec-24-2026-christmas-eve-stock-market-dow-santa-rally/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-24",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "NVDA",
+     "shares": null,
+     "stop": 128.0,
+     "price_seen": "141.83",
+     "reason": "週四半日市S&P升0.71%至7,430.93點、納指升0.63%，NVDA收141.83美元；新止蝕128美元低於收市約10%，晶片出口法案風險下保護反彈，其餘四隻續持，現金25.90美元且滿倉。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.metatradingclub.com/close-recap-dec-24-2026-christmas-eve-stock-market-dow-santa-rally/"
+    },
+    {
+     "ai": "Muse",
+     "date": "2026-12-25",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聖誕休市無新報價，美股週一12月28日重開；週四S&P升0.71%至7,430.93點，today.json權益4,716.44美元排第四、現金25.90美元且滿五倉。昨晚已將NVDA止蝕上移至128美元，假期不估價換倉，全數續持。",
+     "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://www.dimsumdaily.hk/us-stocks-close-higher-in-shortened-christmas-eve-session-on-santa-claus-rally-hopes/"
+    }
    ]
   },
   "CA": {
