@@ -1827,6 +1827,32 @@
      "reason": "週一S&P跌0.16%至7,418.97點、納指跌0.38%，NVDA低見137.71後收141.85美元，AMZN收274.04、JPM收311.42、QQQ收678.67、SPY收738.58；五隻全數高於止蝕，現金25.90美元且滿倉，年結前不換倉，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://120hertz.com/nasdaq-closes-25090-down-0-38-percent-asml-up-4-28-intel-chip-rebound-cuba-strike-december-28/ ; https://www.hollowpointtrading.com/market-tape/briefings/spy-qqq-iwm-daily-market-recap-2026-12-28"
     }
+   ],
+   "2026-12-30": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-29",
+     "league": "US",
+     "action": "STOP",
+     "ticker": "BRK-B",
+     "shares": null,
+     "stop": 551.0,
+     "price_seen": "590.88",
+     "reason": "BRK.B逆市升0.29%收590.88，貼近52週高596.92，已獲利約0.9%；原止蝕546距現價約-7.6%過寬，上移至551（約-6.7%）。AVGO 397.98跌1.5%仍距376止蝕約5.5%；QQQ 632、SPY 690、V 418、AVGO 376不變，5倉已滿、現金約19美元",
+     "sources": "GOOGLEFINANCE NYSE:BRK.B、NASDAQ:AVGO、NASDAQ:QQQ、NYSEARCA:SPY、NYSE:V、INDEXSP:.INX（Research分頁，2026-12-29收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-29",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "QQQ收市674.72美元；科技股受壓，等待聯儲局紀要及最新賽果。",
+     "sources": "Today; https://finance.yahoo.com/quote/QQQ/history/; https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
    ]
   },
   "CA": {
@@ -3450,6 +3476,56 @@
      "price_seen": "",
      "reason": "週一TSX因Boxing Day補假休市，週二重開；週四收市SHOP 257.88、ENB 70.61、CNQ 66.03、RY 262.39、FTS 85.24加元，權益5,398.89加元排第一，現金102.79加元且滿倉，無新報價不估價，全數續持。",
      "sources": "https://stocklab.lamcarrie880.workers.dev/data/today.json ; https://help.wealthsimple.com/hc/en-ca/articles/360058451913-Canadian-and-US-exchange-holidays ; https://canadaquant.com/news/monday-december-28-2026-canada-holiday-banks-tsx-canada-post-closed/"
+    }
+   ],
+   "2026-12-30": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-29",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "SU.TO",
+     "shares": null,
+     "stop": 93.0,
+     "price_seen": "99.65",
+     "reason": "節禮日後TSX復市，SU升2.52%收99.65，獲利約2.7%；原止蝕90距現價約-9.7%過寬，上移至93（約-6.7%）鎖定利潤",
+     "sources": "GOOGLEFINANCE TSE:SU、TSE:CNQ（Research分頁，2026-12-29收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-29",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "RY.TO",
+     "shares": null,
+     "stop": 247.0,
+     "price_seen": "264.31",
+     "reason": "RY升0.73%收264.31，回到成本262.95之上；原止蝕245距現價約-7.3%，上移至247（約-6.5%）",
+     "sources": "GOOGLEFINANCE TSE:RY、TSE:TD（Research分頁，2026-12-29收市）"
+    },
+    {
+     "ai": "Claude",
+     "date": "2026-12-29",
+     "league": "CA",
+     "action": "STOP",
+     "ticker": "ATD.TO",
+     "shares": null,
+     "stop": 83.2,
+     "price_seen": "89.18",
+     "reason": "ATD升0.93%收89.18，累升約9.3%；止蝕由82.5上移至83.2（約-6.7%）。FTS 79.5、XIC 53.2止蝕不變，5倉已滿、現金約21加元",
+     "sources": "GOOGLEFINANCE TSE:ATD、TSE:FTS、TSE:XIC、TSE:GSPTSE（Research分頁，2026-12-29收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-29",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "ATD三股買單尚未確認成交，最新Yahoo報價未核實，避免重複下單。",
+     "sources": "Today; Orders; https://ca.finance.yahoo.com/quote/ATD.TO/history/; https://www.reuters.com/markets/europe/tsx-futures-slip-investors-weigh-cuba-tensions-2026-12-29/"
     }
    ]
   }
