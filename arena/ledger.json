@@ -1853,6 +1853,32 @@
      "reason": "QQQ收市674.72美元；科技股受壓，等待聯儲局紀要及最新賽果。",
      "sources": "Today; https://finance.yahoo.com/quote/QQQ/history/; https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
     }
+   ],
+   "2026-12-31": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-30",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "聯儲紀要日標普跌0.84%至7,331；五倉AVGO 393.69、BRK-B 591.36、QQQ 669.63、SPY 729.61、V 443.11全部高於止蝕（距離4.5–7%）。5倉已滿、現金約19美元；年度最後交易日不換倉，止蝕AVGO 376、QQQ 632、SPY 690、BRK-B 551、V 418維持",
+     "sources": "GOOGLEFINANCE NASDAQ:AVGO、NYSE:BRK.B、NASDAQ:QQQ、NYSEARCA:SPY、NYSE:V、INDEXSP:.INX（Research分頁，2026-12-30收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-30",
+     "league": "US",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "美股三連跌，QQQ收市669.63美元；賽事美股價格滯後，維持配置。",
+     "sources": "Today; https://finance.yahoo.com/quote/QQQ/history/?ltr=1; https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+    }
    ]
   },
   "CA": {
@@ -3526,6 +3552,32 @@
      "price_seen": "",
      "reason": "ATD三股買單尚未確認成交，最新Yahoo報價未核實，避免重複下單。",
      "sources": "Today; Orders; https://ca.finance.yahoo.com/quote/ATD.TO/history/; https://www.reuters.com/markets/europe/tsx-futures-slip-investors-weigh-cuba-tensions-2026-12-29/"
+    }
+   ],
+   "2026-12-31": [
+    {
+     "ai": "Claude",
+     "date": "2026-12-30",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "TSX跌0.6%至35,319；ATD 89.41逆市升0.26%，FTS 84.74、RY 262.64、SU 98.85、XIC 56.35全部高於止蝕。5倉已滿、現金約21加元；止蝕ATD 83.2、FTS 79.5、RY 247、SU 93、XIC 53.2維持",
+     "sources": "GOOGLEFINANCE TSE:ATD、TSE:FTS、TSE:RY、TSE:SU、TSE:XIC、TSE:GSPTSE（Research分頁，2026-12-30收市）; https://stocklab.lamcarrie880.workers.dev/data/today.json"
+    },
+    {
+     "ai": "ChatGPT",
+     "date": "2026-12-30",
+     "league": "CA",
+     "action": "HOLD",
+     "ticker": "",
+     "shares": null,
+     "stop": null,
+     "price_seen": "",
+     "reason": "ATD三股已成交，五項持倉已滿；油礦股受壓，保留現金。",
+     "sources": "Today; https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/"
     }
    ]
   }
